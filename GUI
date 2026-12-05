@@ -35,7 +35,7 @@ def run_in_thread():
         global errorflag 
         errorflag=True
         flag =0
-        ser2 = serial.Serial('COM3', 115200, timeout=1)
+        ser2 = serial.Serial('COM5', 115200, timeout=1)
         while(1):
             if(flag):
                 errorflag=True 
@@ -110,7 +110,7 @@ labelIMU.grid(row=0, column=3, rowspan=1, columnspan=1, sticky="nsew")
 labelGPS= tk.Label(gui_frame, text="GPS", bg="lightgrey", bd=1, relief="sunken")
 labelGPS.grid(row=0, column=4, rowspan=1, columnspan=4, sticky="nsew")
 
-labelAngV= tk.Label(gui_frame, text="Angular Velocity", bg="lightgrey", bd=1, relief="sunken")
+labelAngV= tk.Label(gui_frame, text="Angular Velocity(rad/s)", bg="lightgrey", bd=1, relief="sunken")
 labelAngV.grid(row=1, column=0, rowspan=1, columnspan=1, sticky="nsew")
 labelAngVX= tk.Label(gui_frame, textvariable=AngVelX, bd=1, relief="sunken")
 labelAngVX.grid(row=1, column=1, rowspan=1, columnspan=1, sticky="nsew")
@@ -124,7 +124,7 @@ labelLat.grid(row=1, column=4, rowspan=1, columnspan=2, sticky="nsew")
 labelLatX= tk.Label(gui_frame, textvariable=Lat, bd=1, relief="sunken")
 labelLatX.grid(row=1, column=6, rowspan=1, columnspan=2, sticky="nsew")
 
-labelAcc= tk.Label(gui_frame, text="Acceloration", bg="lightgrey", bd=1, relief="sunken")
+labelAcc= tk.Label(gui_frame, text="Acceloration(m/s^2)", bg="lightgrey", bd=1, relief="sunken")
 labelAcc.grid(row=2, column=0, rowspan=1, columnspan=1, sticky="nsew")
 labelAccX= tk.Label(gui_frame, textvariable=AccX, bd=1, relief="sunken")
 labelAccX.grid(row=2, column=1, rowspan=1, columnspan=1, sticky="nsew")
@@ -138,7 +138,7 @@ labelLong.grid(row=2, column=4, rowspan=1, columnspan=2, sticky="nsew")
 labelLongX= tk.Label(gui_frame, textvariable=Long, bd=1, relief="sunken")
 labelLongX.grid(row=2, column=6, rowspan=1, columnspan=2, sticky="nsew")
 
-labelHfeild= tk.Label(gui_frame, text="Magnetic Feild", bg="lightgrey", bd=1, relief="sunken")
+labelHfeild= tk.Label(gui_frame, text="Magnetic Feild(uT)", bg="lightgrey", bd=1, relief="sunken")
 labelHfeild.grid(row=3, column=0, rowspan=1, columnspan=1, sticky="nsew")
 labelHfeildX= tk.Label(gui_frame, textvariable=MFeildX, bd=1, relief="sunken")
 labelHfeildX.grid(row=3, column=1, rowspan=1, columnspan=1, sticky="nsew")
